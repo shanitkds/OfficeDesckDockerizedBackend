@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+env
+env310
+media
+db.sqlite3
+.git
+.gitignore
